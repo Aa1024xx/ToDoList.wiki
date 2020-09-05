@@ -9,3 +9,5 @@ npm run build </br>
 npm test </br> 
 
 npm run eject </br> 
+
+^ 1位， ～ 2位
